@@ -1,0 +1,264 @@
+/* =========================================
+   1. DESIGN TOKENS (60-30-10 & 8pt Grid)
+   ========================================= */
+:root {
+  /* Colors */
+  --bg-primary: #fafafa;      /* 60% Dominant */
+  --bg-secondary: #ffffff;    /* 30% Cards/Surfaces */
+  --text-main: #18181b;
+  --text-muted: #52525b;
+  --accent: #2563eb;          /* 10% Brand Accent */
+  --accent-hover: #1d4ed8;
+  --border-subtle: #e4e4e7;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* 8-Point Spacing Scale */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2rem;     /* 32px */
+  --space-xl: 4rem;     /* 64px */
+  --space-2xl: 6rem;    /* 96px */
+
+  /* Layout & Borders */
+  --max-width: 1100px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+/* =========================================
+   2. RESET & BASE STYLES
+   ========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================
+   3. TYPOGRAPHY & REUSABLE UTILITIES
+   ========================================= */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  margin-bottom: var(--space-md);
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  margin-bottom: var(--space-lg);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-xs);
+}
+
+p {
+  color: var(--text-muted);
+  max-width: 65ch; /* Optimal reading line length */
+}
+
+.container {
+  width: 90%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+}
+
+/* Buttons (Minimum 44px touch target) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   4. HEADER & NAVIGATION (Mobile-First)
+   ========================================= */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(250, 250, 250, 0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-block: var(--space-sm);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  list-style: none;
+}
+
+.nav-links a:not(.btn-primary) {
+  padding: var(--space-xs);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:not(.btn-primary):hover {
+  color: var(--accent);
+}
+
+/* =========================================
+   5. SECTIONS & PROJECT GRID
+   ========================================= */
+.hero {
+  padding-block: var(--space-xl);
+}
+
+.hero .lead {
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  margin-bottom: var(--space-lg);
+}
+
+.projects, .about {
+  padding-block: var(--space-xl);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: var(--space-lg);
+}
+
+.project-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.08);
+}
+
+.project-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background-color: var(--border-subtle);
+}
+
+.card-content {
+  padding: var(--space-md);
+}
+
+.card-content p {
+  margin-bottom: var(--space-sm);
+  font-size: 0.95rem;
+}
+
+.text-link {
+  display: inline-block;
+  padding-block: var(--space-xs);
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   6. FOOTER
+   ========================================= */
+.site-footer {
+  padding-block: var(--space-xl);
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.site-footer p {
+  margin-inline: auto;
+  margin-bottom: var(--space-md);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.social-links a:hover {
+  color: var(--text-main);
+}
+
+/* =========================================
+   7. DESKTOP BREAKPOINTS
+   ========================================= */
+@media (min-width: 768px) {
+  .nav-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero {
+    padding-block: var(--space-2xl);
+  }
+}
