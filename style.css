@@ -1,6 +1,4 @@
-/* =========================================
-   1. DESIGN TOKENS (60-30-10 & 8pt Grid)
-   ========================================= */
+/* A 60-30-10 and 8pt Grid */
 :root {
   /* Colors */
   --bg-primary: #fafafa;      /* 60% Dominant */
@@ -11,11 +9,11 @@
   --accent-hover: #1d4ed8;
   --border-subtle: #e4e4e7;
 
-  /* Typography */
+  /* The fonts */
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
 
-  /* 8-Point Spacing Scale */
+  /* 8-Point Spacing */
   --space-xs: 0.5rem;   /* 8px */
   --space-sm: 1rem;     /* 16px */
   --space-md: 1.5rem;   /* 24px */
@@ -29,9 +27,7 @@
   --radius-lg: 12px;
 }
 
-/* =========================================
-   2. RESET & BASE STYLES
-   ========================================= */
+/* The Base Style */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
