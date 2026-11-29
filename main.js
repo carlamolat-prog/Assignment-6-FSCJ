@@ -10,7 +10,7 @@ if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
   themeToggle.textContent = '☀️';
 }
 
-// Toggle Theme on Click for Dark or Light Mode.
+// Toggle Theme on Click for Dark or Light Mode on upper right corner of page.
 themeToggle.addEventListener('click', () => {
   const isDark = htmlElement.getAttribute('data-theme') === 'dark';
 
