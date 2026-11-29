@@ -57,9 +57,7 @@ a {
   text-decoration: none;
 }
 
-/* =========================================
-   3. TYPOGRAPHY & REUSABLE UTILITIES
-   ========================================= */
+/* Typography */
 h1, h2, h3 {
   font-family: var(--font-heading);
   line-height: 1.2;
@@ -111,9 +109,7 @@ p {
   transform: translateY(-1px);
 }
 
-/* =========================================
-   4. HEADER & NAVIGATION (Mobile-First)
-   ========================================= */
+/* Mobile-First Site Heading */
 .site-header {
   position: sticky;
   top: 0;
@@ -154,9 +150,7 @@ p {
   color: var(--accent);
 }
 
-/* =========================================
-   5. SECTIONS & PROJECT GRID
-   ========================================= */
+/* Sections and Project cards */
 .hero {
   padding-block: var(--space-xl);
 }
@@ -218,9 +212,7 @@ p {
   text-decoration: underline;
 }
 
-/* =========================================
-   6. FOOTER
-   ========================================= */
+/* Footer containing contact information */
 .site-footer {
   padding-block: var(--space-xl);
   border-top: 1px solid var(--border-subtle);
@@ -245,9 +237,7 @@ p {
   color: var(--text-main);
 }
 
-/* =========================================
-   7. DESKTOP BREAKPOINTS
-   ========================================= */
+/* Desktop Layout*/
 @media (min-width: 768px) {
   .nav-wrapper {
     flex-direction: row;
