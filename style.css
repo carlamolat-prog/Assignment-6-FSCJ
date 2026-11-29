@@ -125,9 +125,29 @@ p {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(250, 250, 250, 0.9);
+  background-color: color-mix(in srgb, var(--bg-primary) 88%, transparent);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Dark Mode Toggle Button */
+.theme-btn {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--accent);
 }
 
 .nav-wrapper {
