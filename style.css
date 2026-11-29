@@ -27,6 +27,17 @@
   --radius-lg: 12px;
 }
 
+/* Dark Mode Toggle */
+[data-theme="dark"] {
+  --bg-primary: #121214;
+  --bg-secondary: #1c1c20;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --border-subtle: #27272a;
+}
+
 /* The Base Style */
 *, *::before, *::after {
   box-sizing: border-box;
